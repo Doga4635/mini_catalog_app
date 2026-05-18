@@ -11,7 +11,7 @@ QuickCart, teknolojik ürünleri keşfetmenize, detaylarını incelemenize ve bu
 Bu projeyi yerel bilgisayarınızda çalıştırmak için aşağıdaki adımları sırasıyla takip edin:
 
 1. Ön Gereksinimler <br>
-Sisteminizde Flutter SDK'nın yüklü olduğundan emin olun. Eğer yüklü değilse Flutter Kurulum Rehberi üzerinden kurulumu tamamlayabilirsiniz.
+Sisteminizde Git ve Flutter SDK'nın yüklü olduğundan emin olun. Eğer yüklü değilse <a href="https://git-scm.com/install/" target="_blank">Git</a> ve <a href="https://docs.flutter.dev/install" target="_blank">Flutter</a> Kurulum Rehberleri üzerinden kurulumları tamamlayabilirsiniz.
 
 2. Projeyi Klonlayın <br>
 Öncelikle projeyi bilgisayarınıza indirin:
